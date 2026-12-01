@@ -1,0 +1,2 @@
+import { defaultBrand } from "./brand.config";
+export const appConfig={name:"ABP Advogados Associados",description:"Direitos trabalhistas do empregado: trabalho sem carteira assinada, horas extras, acerto da demissão, FGTS e adicionais.",brand:defaultBrand,features:{catalog:false,account:false,admin:false},navigation:[{label:"Situações",to:"#situacoes"},{label:"Como funciona",to:"#como-funciona"},{label:"Escritório",to:"#escritorio"},{label:"Dúvidas",to:"#duvidas"}]};

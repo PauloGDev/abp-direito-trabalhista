@@ -1,0 +1,168 @@
+{
+  "project": {
+    "name": "ABP Advogados Associados · Direitos trabalhistas",
+    "displayName": "ABP Advogados Associados",
+    "conversionAction": "Formulário de triagem com encaminhamento ao WhatsApp",
+    "slug": "abp-direitos-trabalhistas",
+    "sourceTemplate": "Template 1",
+    "sourceVersion": "1.2.0",
+    "briefing": "Copy_LP_Direitos_Trabalhistas_ABP_Advogados_v2.pdf (4Juris, 24/11/2026)"
+  },
+  "professional": {
+    "name": "Dr. Moisés Noronha",
+    "officeName": "ABP Advogados Associados",
+    "oab": "",
+    "area": "Direito do Trabalho",
+    "city": "",
+    "biography": "atua com foco em direito do trabalho e no atendimento a trabalhadores."
+  },
+  "contact": {
+    "whatsapp": "",
+    "whatsappMessage": "Olá! Vim pelo site da ABP Advogados Associados e respondi às perguntas sobre o meu trabalho.",
+    "email": "",
+    "linkedin": ""
+  },
+  "location": {
+    "city": "",
+    "addressLocality": "",
+    "addressRegion": "",
+    "postalCode": "",
+    "regions": "",
+    "address": "",
+    "hours": "",
+    "mapsQuery": ""
+  },
+  "theme": {
+    "primary": "#b28a4b",
+    "secondary": "#050505",
+    "style": "Institucional (Template 1)"
+  },
+  "seo": {
+    "title": "Direitos trabalhistas: sem carteira, horas extras e demissão | ABP Advogados",
+    "description": "Trabalhou sem carteira, fez hora extra sem receber ou saiu sem o acerto completo? Entenda quais direitos trabalhistas podem ser analisados no seu caso.",
+    "socialImage": "/images/og-abp-direitos-trabalhistas.jpg",
+    "socialImageAlt": "Carteira de Trabalho sobre um notebook, com a pergunta: trabalhou sem carteira, fez hora extra ou saiu sem o acerto completo? ABP Advogados Associados."
+  },
+  "hero": {
+    "kicker": "Direitos trabalhistas do empregado",
+    "title": "Trabalhou sem carteira, fez hora extra sem receber ou saiu sem o acerto completo? Entenda quais direitos trabalhistas podem ser analisados no seu caso",
+    "description": "Muitos trabalhadores deixam de receber valores por não saber o que a lei garante. Cada situação precisa ser analisada: como era o trabalho, como ele terminou e o que mostra o que aconteceu.",
+    "cta": "Conte o que aconteceu no seu trabalho",
+    "highlights": ["Atendimento pelo WhatsApp e por videochamada", "Explicação em linguagem simples", "Cada caso é analisado individualmente"]
+  },
+  "audience": "Trabalhadores e trabalhadoras que trabalharam sem carteira, fizeram horas extras sem receber, saíram sem o acerto completo ou tiveram outros direitos trabalhistas descumpridos",
+  "recognition": {
+    "title": "Talvez você se reconheça em alguma destas situações",
+    "items": [
+      "Trabalhou meses ou anos sem carteira assinada, ou o registro só veio muito tempo depois.",
+      "Ficava depois do horário, trabalhava no fim de semana ou não tinha intervalo, e isso não aparecia no pagamento.",
+      "Foi mandado embora e o acerto veio menor do que deveria, atrasado ou nem veio.",
+      "Foi ver o FGTS e descobriu que a empresa não depositou.",
+      "Recebia parte do salário “por fora”, em dinheiro ou Pix, sem aparecer no holerite.",
+      "Trabalhava com barulho, produtos químicos, calor, eletricidade ou outro risco e nunca recebeu adicional."
+    ],
+    "note": "Muita gente nessa situação acha que não há nada a fazer, ou que já é tarde. Nem sempre é assim.",
+    "cta": "Conte o que aconteceu com você"
+  },
+  "services": [
+    { "title": "Trabalho sem carteira assinada", "description": "Quando havia horário, ordens e pagamento, o vínculo de emprego pode ser reconhecido, com registro das datas reais." },
+    { "title": "Horas extras e intervalo", "description": "Horas além da jornada, trabalho em folga e intervalo para refeição que não era respeitado." },
+    { "title": "Acerto da demissão", "description": "Saldo de salário, aviso prévio, férias, 13º e multa sobre o FGTS na dispensa sem justa causa." },
+    { "title": "FGTS não depositado", "description": "Meses em que o depósito não foi feito, mesmo com o desconto ou a promessa da empresa." },
+    { "title": "Insalubridade e periculosidade", "description": "Adicional para quem trabalha exposto a agentes nocivos ou a risco, conforme perícia." },
+    { "title": "Salário por fora", "description": "O valor pago por fora pode ser somado ao salário para calcular férias, 13º e FGTS." },
+    { "title": "Acidente ou doença do trabalho", "description": "Quando o trabalho causou ou piorou um problema de saúde, a responsabilidade da empresa pode ser analisada." },
+    { "title": "Quando a empresa descumpre o contrato", "description": "Atraso de salário, falta de FGTS e outras faltas graves podem permitir que o trabalhador encerre o contrato com os direitos de uma demissão sem justa causa." }
+  ],
+  "myths": {
+    "title": "Quatro ideias que fazem muita gente desistir antes da hora",
+    "items": [
+      { "title": "“Não tenho como provar.”", "text": "Mensagens de WhatsApp, comprovantes de pagamento, fotos, registros de ponto e colegas que viram a rotina podem ajudar a mostrar o que aconteceu." },
+      { "title": "“Assinei o acerto, então acabou.”", "text": "Assinar o termo de rescisão, em regra, não impede que valores pagos a menos ou que não foram pagos sejam analisados." },
+      { "title": "“Já saí de lá faz tempo.”", "text": "Existe prazo, e por isso vale não deixar para depois. Em regra, a ação deve ser proposta em até dois anos depois da saída, e alcança os últimos cinco anos de trabalho." },
+      { "title": "“Pedi demissão, então não tenho direito a nada.”", "text": "Quem pede demissão continua com direito a saldo de salário, férias e 13º proporcionais, e as horas extras ou o FGTS que ficaram para trás também podem ser analisados." }
+    ],
+    "note": "Esta página tem caráter informativo e não substitui a análise individual de cada caso.",
+    "cta": "Tire a sua dúvida com a equipe"
+  },
+  "profile": {
+    "title": "Esta análise é indicada para quem",
+    "items": [
+      "Trabalhou como empregado, com ou sem carteira assinada, para uma empresa, um comércio, uma obra ou uma casa de família.",
+      "Ainda trabalha lá ou saiu há menos de dois anos.",
+      "Acredita que algum valor não foi pago ou foi pago a menos.",
+      "Tem alguma coisa que mostre o que aconteceu: documentos, mensagens, comprovantes ou colegas que possam confirmar."
+    ],
+    "note": "Servidores públicos concursados, em regra, não têm o caso analisado na Justiça do Trabalho. Quem foi contratado como MEI ou PJ pode ter a situação avaliada com atenção, caso a caso."
+  },
+  "about": {
+    "title": "Quem vai olhar o seu caso",
+    "closing": "O caso é explicado em linguagem simples: o que a lei garante, o que ajuda a provar e o que ainda precisa ser verificado."
+  },
+  "process": {
+    "title": "Como funciona o primeiro atendimento",
+    "steps": [
+      "Você responde algumas perguntas rápidas sobre o seu trabalho. Leva cerca de 2 minutos.",
+      "O atendimento inicial do escritório fala com você pelo WhatsApp, no horário que você escolher, e confirma os dados.",
+      "O Dr. Moisés analisa a sua situação e explica quais caminhos podem existir e o que ajuda a provar.",
+      "Tudo pode ser feito pelo WhatsApp e por videochamada."
+    ],
+    "note": "O envio das informações não representa contratação nem conclusão sobre o seu caso.",
+    "cta": "Comece pelas perguntas"
+  },
+  "evidence": {
+    "title": "O que pode ajudar a mostrar o que aconteceu",
+    "items": [
+      "Carteira de trabalho, holerites e o termo de rescisão, se houver.",
+      "Extrato do FGTS, que pode ser consultado no aplicativo do FGTS.",
+      "Conversas de WhatsApp com o patrão, o encarregado ou o grupo do trabalho.",
+      "Comprovantes de Pix ou transferências, inclusive do que era pago por fora.",
+      "Fotos do local, de escalas, do ponto ou de mensagens com horários.",
+      "Colegas que trabalhavam junto e viram a rotina."
+    ],
+    "note": "Não tem quase nada guardado? Muitos casos começam com poucas provas, e parte do trabalho é saber o que buscar.",
+    "warning": "Os documentos não devem ser enviados pela página. A equipe indica o canal certo depois do primeiro contato.",
+    "cta": "Conte quais provas você tem"
+  },
+  "form": {
+    "title": "Conte um pouco sobre o seu trabalho",
+    "intro": "Estas informações ajudam o escritório a organizar o primeiro atendimento. O envio não confirma o preenchimento dos requisitos jurídicos.",
+    "outOfProfileMessage": "Pelas suas respostas, a sua situação está fora do perfil atendido por esta página. Isso não é uma conclusão sobre os seus direitos: apenas indica que este canal não é o mais indicado para o seu caso.",
+    "privacyNotice": "Informe o número de WhatsApp em que a equipe do escritório pode falar com você. Os seus dados serão usados exclusivamente pelo escritório ABP Advogados Associados para o atendimento do seu caso, conforme a Lei Geral de Proteção de Dados (Lei nº 13.709/2018).",
+    "consent": "Autorizo o escritório ABP Advogados Associados a utilizar as informações deste formulário, inclusive as relativas a acidente ou doença, se informadas, exclusivamente para a análise inicial do meu caso, e a entrar em contato pelo WhatsApp e telefone informados, conforme a Política de Privacidade."
+  },
+  "faq": {
+    "title": "Perguntas frequentes",
+    "items": [
+      { "question": "Ainda trabalho na empresa. Posso pedir os meus direitos?", "answer": "Pode ser possível, e a análise ajuda a entender o momento certo e os cuidados de cada caso." },
+      { "question": "Fui demitido por justa causa. Perdi tudo?", "answer": "Não necessariamente. A justa causa pode ser analisada e, se não tiver fundamento, pode ser revertida." },
+      { "question": "Saí há mais de dois anos. Ainda dá?", "answer": "Em regra, o prazo para cobrar valores é de dois anos depois da saída. O pedido só para registrar na carteira o tempo trabalhado sem registro, para fins de aposentadoria, pode ser analisado mesmo depois disso." },
+      { "question": "Trabalhei sem carteira. Tenho os mesmos direitos?", "answer": "Pode ter. Com o vínculo reconhecido, o período passa a contar como emprego, com os direitos de qualquer trabalhador registrado." },
+      { "question": "Fui contratado como MEI ou PJ, mas trabalhava como empregado. E agora?", "answer": "Esse tema está em discussão no Supremo Tribunal Federal, e cada caso precisa ser avaliado com atenção antes de qualquer passo." },
+      { "question": "Trabalhei em casa de família. Conta?", "answer": "Pode contar. Quem trabalha mais de dois dias por semana na mesma casa, de forma contínua, é considerado empregado doméstico e tem direito ao registro e aos direitos trabalhistas." },
+      { "question": "Posso entrar na Justiça do Trabalho sozinho?", "answer": "Em algumas situações, a lei permite que o próprio trabalhador apresente o pedido. A orientação jurídica ajuda principalmente a organizar as provas e a calcular o que pode ser cobrado." }
+    ]
+  },
+  "finalCta": {
+    "title": "O primeiro passo é contar o que aconteceu no seu trabalho",
+    "text": "Responda às perguntas e o escritório olha o seu caso com você, com calma e em linguagem simples.",
+    "cta": "Conte o seu caso"
+  },
+  "assets": "Imagens enviadas pela equipe em materiais-cliente/; versões otimizadas em public/images/",
+  "approval": {
+    "responsible": "Dr. Moisés Noronha (ABP Advogados Associados)",
+    "approved": false
+  },
+  "pending": [
+    "Número da OAB do Dr. Moisés (primeira dobra, seção do escritório e rodapé) e se outro advogado aparece na página",
+    "Número oficial de WhatsApp que recebe os contatos e quem faz o primeiro atendimento",
+    "Forma de contato: só depois do formulário (implementado) ou formulário opcional com botão direto para o WhatsApp",
+    "Endereço do escritório, cidade/UF, há quantos anos atua, atendimento presencial e se atende a região ou todo o Brasil",
+    "Domínio público da página (VITE_SITE_URL em .env.production)",
+    "Foto profissional do Dr. Moisés (o logo já foi recebido e aplicado)",
+    "Política de Privacidade e Termos de uso (texto enviado pela 4Juris para revisão)",
+    "Conferência jurídica dos trechos marcados em lilás no briefing (seções 4, 5, 6 e 11)",
+    "Confirmar se todas as situações da seção 4 fazem parte da atuação",
+    "Confirmar os critérios de fora do perfil no formulário: servidor concursado ou saída há mais de 2 anos"
+  ]
+}
