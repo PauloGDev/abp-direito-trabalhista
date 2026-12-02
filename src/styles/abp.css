@@ -6,11 +6,9 @@ body{color:#f4f4f2;line-height:1.5}
 .brand-logo-mark{display:inline-flex;align-items:center;gap:12px;color:#fff}
 .brand>.brand-logo-mark{display:inline-flex;width:auto;height:auto;border:0;border-radius:0;place-items:initial}
 .brand-logo-mark img{display:block;width:auto;height:50px}
-.brand-caption{padding-left:12px;border-left:1px solid #ffffff40;color:#d7d7d3;font-size:.6rem;font-weight:600;letter-spacing:.24em;line-height:1.6;text-transform:uppercase;max-width:9.6em}
 .footer-brand{margin-bottom:18px}
 .footer-brand img{height:76px}
-.footer-grid .brand-caption{color:#d7d7d3;font-size:.64rem}
-@media(max-width:600px){.brand-logo-mark img{height:44px}.brand-caption{font-size:.55rem}.footer-brand img{height:64px}}
+@media(max-width:600px){.brand-logo-mark img{height:44px}.footer-brand img{height:64px}}
 .skip-link{position:absolute;left:16px;top:-60px;z-index:60;padding:10px 14px;border-radius:5px;background:#fff;color:#050505;font-weight:700;font-size:.85rem}
 .skip-link:focus{top:12px}
 a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible,[tabindex="-1"]:focus-visible{outline:2px solid var(--gold-light);outline-offset:3px}
